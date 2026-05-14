@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const nav = [
@@ -14,9 +15,14 @@ export function SiteHeader() {
           href="/"
           className="flex items-center gap-2 font-semibold tracking-tight text-slate-900 dark:text-white"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-600 text-sm font-bold text-white">
-            B2
-          </span>
+          <Image
+            src="/images/logo-mark.svg"
+            alt="UzTrade B2B"
+            width={36}
+            height={36}
+            className="rounded-lg shadow-sm"
+            unoptimized
+          />
           <span className="hidden sm:inline">UzTrade B2B</span>
         </Link>
         <nav className="flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300">

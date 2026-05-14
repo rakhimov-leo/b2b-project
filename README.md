@@ -15,7 +15,7 @@ npm install
 npm run dev
 ```
 
-Brauzerda oching: [http://localhost:3000](http://localhost:3000)
+Brauzerda oching: [http://localhost:3031](http://localhost:3031)
 
 ## Skriptlar
 
@@ -49,3 +49,7 @@ Keyin GitHubda yangi repository yaratib, yuqoridagi `origin` manzilini o‘z rep
 ## Eslatma
 
 Autentifikatsiya va ma’lumotlar bazasi **yo‘q** — bu faqat UI va yo‘nalishlar namunasi.
+
+## Muammo: `npm install` va sertifikat
+
+Agar `UNABLE_TO_VERIFY_LEAF_SIGNATURE` xatosi chiqsa, odatda korporativ proxy yoki TLS tekshiruvi sabab bo‘ladi. Boshqa tarmoqda urinib ko‘ring yoki tarmoq/admin sozlamalariga mos SSL sertifikatini tizimga qo‘shing (`NODE_EXTRA_CA_CERTS` yoki korporativ root CA).

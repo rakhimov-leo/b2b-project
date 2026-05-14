@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const links = [
@@ -15,9 +16,14 @@ export default function DashboardLayout({
     <div className="flex min-h-screen bg-slate-100 dark:bg-slate-950">
       <aside className="hidden w-56 shrink-0 border-r border-slate-200 bg-white px-4 py-6 dark:border-slate-800 dark:bg-slate-900 md:block">
         <Link href="/" className="flex items-center gap-2 px-2 font-semibold text-slate-900 dark:text-white">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-600 text-xs font-bold text-white">
-            B2
-          </span>
+          <Image
+            src="/images/logo-mark.svg"
+            alt="UzTrade B2B"
+            width={32}
+            height={32}
+            className="rounded-lg"
+            unoptimized
+          />
           UzTrade B2B
         </Link>
         <nav className="mt-8 flex flex-col gap-1 text-sm font-medium">

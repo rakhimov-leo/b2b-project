@@ -59,23 +59,27 @@ export const catalogItems = [
     sku: "SKU-IN400",
     narx: "45 000 000",
     ombor: "120 dona",
+    rasm: "/images/catalog-pump.svg",
   },
   {
     nomi: "PLC boshqaruv moduli",
     sku: "SKU-PLC88",
     narx: "8 900 000",
     ombor: "34 dona",
+    rasm: "/images/catalog-plc.svg",
   },
   {
     nomi: "To‘qimachilik ipligi (40/1)",
     sku: "SKU-YARN401",
     narx: "3 200 000",
     ombor: "18 tonna",
+    rasm: "/images/catalog-yarn.svg",
   },
   {
     nomi: "Konstruksiya profili 6m",
     sku: "SKU-PR606",
     narx: "1 150 000",
     ombor: "860 ta",
+    rasm: "/images/catalog-profile.svg",
   },
 ] as const;

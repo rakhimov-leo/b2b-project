@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { StatusPill } from "@/components/status-pill";
 import { orders, statCards } from "@/lib/demo-data";
 
@@ -9,13 +10,25 @@ export const metadata = {
 export default function DashboardPage() {
   return (
     <div className="mx-auto max-w-6xl space-y-8">
-      <div>
-        <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
-          Boshqaruv paneli
-        </h1>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-          Namuna ma’lumotlar. Haqiqiy KPI va buyurtmalar backenddan keladi.
-        </p>
+      <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-sm dark:border-slate-800">
+        <div className="relative h-36 w-full sm:h-40">
+          <Image
+            src="/images/hero-b2b.svg"
+            alt=""
+            fill
+            className="object-cover object-[center_30%] opacity-90"
+            unoptimized
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-transparent" />
+          <div className="absolute inset-0 flex flex-col justify-end p-5 sm:p-6">
+            <h1 className="text-2xl font-bold tracking-tight text-white">
+              Boshqaruv paneli
+            </h1>
+            <p className="mt-1 max-w-xl text-sm text-slate-300">
+              Namuna ma’lumotlar. Haqiqiy KPI va buyurtmalar backenddan keladi.
+            </p>
+          </div>
+        </div>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
